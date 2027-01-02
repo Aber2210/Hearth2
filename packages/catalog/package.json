@@ -1,0 +1,10 @@
+{
+  "name": "@hearth/catalog",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "description": "室内成像与感知技术库（31 种）与墙体材料衰减表",
+  "exports": { ".": "./src/index.ts" },
+  "types": "./src/index.ts",
+  "dependencies": {"@hearth/spec": "*", "zod": "^4.6.7"}
+}

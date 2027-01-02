@@ -1,0 +1,18 @@
+node_modules/
+dist/
+build/
+coverage/
+.ctx/
+.vite/
+*.log
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
+apps/hub/data/
+.zcode/config.json
+
+# TPIR round byte copies (frozen snapshot and seat work copies); the round notes stay tracked
+_tpir/*/bundle/artifact/
+_tpir/*/work/*/repo/
+_tpir/*/re-review/*/bundle/artifact-*/
+_tpir/*/re-review/*/work-*/

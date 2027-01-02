@@ -1,0 +1,79 @@
+/* Live page */
+.live,
+.planner {
+  height: 100%;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 376px;
+}
+.planner {
+  grid-template-columns: minmax(0, 1.2fr) 480px;
+}
+.stage-wrap {
+  position: relative;
+  min-height: 0;
+}
+.stage {
+  position: absolute;
+  inset: 0;
+}
+.stage-canvas,
+.plan-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  touch-action: none;
+}
+.stage-note {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  text-align: center;
+  color: var(--text);
+  background: rgba(15, 20, 25, 0.55);
+  pointer-events: none;
+}
+.toolbar,
+.legend {
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+.toolbar {
+  top: 12px;
+}
+.toolbar > *,
+.legend > * {
+  padding: 4px 8px;
+  border-radius: 8px;
+  background: rgba(21, 28, 35, 0.88);
+}
+.toolbar button {
+  background: transparent;
+}
+.toolbar .hint {
+  margin: 0;
+  color: var(--text);
+}
+.toast {
+  position: absolute;
+  left: 50%;
+  bottom: 16px;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: calc(100% - 32px);
+  padding: 8px 8px 8px 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--panel);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+}

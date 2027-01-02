@@ -1,0 +1,10 @@
+{
+  "name": "@hearth/spec",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "description": "场景与方案 schema：户型、墙体、家具、干扰、隐私区、住户、监护需求、部署方案、观测帧",
+  "exports": { ".": "./src/index.ts" },
+  "types": "./src/index.ts",
+  "dependencies": {"zod": "^4.6.7"}
+}

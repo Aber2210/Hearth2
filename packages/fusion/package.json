@@ -1,0 +1,19 @@
+{
+  "name": "@hearth/fusion",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "description": "多传感器融合：数据关联、跟踪、姿态、体征、异常事件",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "types": "./src/index.ts",
+  "dependencies": {
+    "@hearth/spec": "*",
+    "@hearth/catalog": "*"
+  },
+  "devDependencies": {
+    "@hearth/planner": "*",
+    "@hearth/sim": "*"
+  }
+}

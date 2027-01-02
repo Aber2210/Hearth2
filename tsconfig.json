@@ -1,0 +1,14 @@
+{
+  "extends": "./tsconfig.base.json",
+  "$comment": "Node-side project: all packages, the hub and the TypeScript tools. The web app (sources and tests) has its own tsconfig (bundler resolution).",
+  "compilerOptions": {
+    "types": ["node"]
+  },
+  "include": [
+    "packages/*/src/**/*.ts",
+    "packages/*/test/**/*.ts",
+    "apps/hub/src/**/*.ts",
+    "apps/hub/test/**/*.ts",
+    "tools/**/*.ts"
+  ]
+}

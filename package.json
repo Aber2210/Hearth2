@@ -1,0 +1,39 @@
+{
+  "name": "hearth",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Hearth（安巢）— 本地优先的家庭健康与安防融合感知系统",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "ctx": "node tools/ctx/status.mjs",
+    "ctx:status": "node tools/ctx/status.mjs",
+    "ctx:gate": "node tools/ctx/gate.mjs",
+    "ctx:handoff": "node tools/ctx/handoff.mjs",
+    "ctx:verify": "node tools/ctx/verify.mjs",
+    "bench:check": "node tools/bench/check-scene-matrix.mjs",
+    "ops:backup": "node tools/ops/backup-cli.mjs",
+    "replay:audit": "node tools/replay/audit-replay.ts",
+    "install:preflight": "node tools/install/preflight.mjs",
+    "bench:weekly": "node tools/bench/run-weekly.mjs",
+    "bench:multiday": "node tools/bench/run-multiday.mjs",
+    "typecheck": "tsc -p tsconfig.json && tsc -p apps/web/tsconfig.json",
+    "test": "node --test \"packages/*/test/*.test.ts\" \"apps/*/test/*.test.ts\"",
+    "lint:boundaries": "node tools/check-boundaries.mjs",
+    "dev": "node apps/hub/src/main.ts --dev",
+    "start": "node apps/hub/src/main.ts --watchdog",
+    "relay": "node apps/hub/src/relay-main.ts",
+    "build": "npm run build -w @hearth/web",
+    "e2e:browser": "node tools/e2e/browser-smoke.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "typescript": "^7.0.2"
+  }
+}

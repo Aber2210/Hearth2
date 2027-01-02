@@ -1,0 +1,10 @@
+{
+  "name": "@hearth/planner",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "description": "规划器：技术选型与布点优化（带约束多目标）",
+  "exports": { ".": "./src/index.ts" },
+  "types": "./src/index.ts",
+  "dependencies": {"@hearth/spec": "*", "@hearth/catalog": "*", "@hearth/physics": "*"}
+}

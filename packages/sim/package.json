@@ -1,0 +1,10 @@
+{
+  "name": "@hearth/sim",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "description": "数字孪生仿真：人员运动/姿态/体征 + 各技术传感器观测模型",
+  "exports": { ".": "./src/index.ts" },
+  "types": "./src/index.ts",
+  "dependencies": {"@hearth/spec": "*", "@hearth/catalog": "*", "@hearth/physics": "*"}
+}

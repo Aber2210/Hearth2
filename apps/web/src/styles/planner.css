@@ -1,0 +1,156 @@
+/* Planner */
+.legend {
+  bottom: 12px;
+}
+.plan-stage {
+  position: relative;
+  min-height: 0;
+}
+.plan-canvas {
+  cursor: pointer;
+}
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+.card > .switch {
+  margin-top: 6px;
+}
+.report {
+  display: flex;
+  flex-direction: column;
+}
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+.tile {
+  display: flex;
+  flex-direction: column;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+}
+.tile b {
+  font-size: 18px;
+  font-variant-numeric: tabular-nums;
+}
+.tile small {
+  color: var(--muted);
+}
+.box {
+  margin-top: 8px;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.box.bad {
+  border-color: var(--red);
+}
+.devices {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.device {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-align: left;
+  padding: 8px 10px;
+}
+.device small {
+  display: block;
+  color: var(--muted);
+}
+.device .money {
+  margin-left: auto;
+  font-variant-numeric: tabular-nums;
+}
+.num {
+  display: inline-grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--violet, #7c4dff);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  flex: none;
+}
+.device-note {
+  margin: 0 0 6px 38px;
+  color: var(--muted);
+  font-size: 12.5px;
+}
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+.table th,
+.table td {
+  padding: 4px 6px;
+  border-bottom: 1px solid var(--line);
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.table th:first-child,
+.table td:first-child {
+  text-align: left;
+}
+.table th {
+  color: var(--muted);
+  font-weight: 500;
+}
+.table tr.total {
+  font-weight: 700;
+}
+.needs {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.needs li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 80px 40px auto;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+}
+.needs small {
+  color: var(--muted);
+  white-space: nowrap;
+}
+.meter {
+  height: 6px;
+  border-radius: 3px;
+  background: var(--line);
+  overflow: hidden;
+}
+.meter i {
+  display: block;
+  height: 100%;
+  background: var(--green);
+}
+
+@keyframes pulse {
+  from {
+    opacity: 0.7;
+  }
+  to {
+    opacity: 1;
+  }
+}

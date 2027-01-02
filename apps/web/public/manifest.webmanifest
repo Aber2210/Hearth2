@@ -1,0 +1,14 @@
+{
+  "id": "/",
+  "name": "安巢 Hearth · 家庭健康与安防",
+  "short_name": "安巢",
+  "description": "本地优先的家庭健康与安防融合感知：语义 3D 场景（辅助视图）、告警、布点规划",
+  "lang": "zh-CN",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f1419",
+  "theme_color": "#0f1419",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purposes": "any" }]
+}

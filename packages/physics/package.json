@@ -1,0 +1,10 @@
+{
+  "name": "@hearth/physics",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "description": "链路物理引擎：几何、遮挡、菲涅尔区、墙体衰减、干扰场 → 链路质量分",
+  "exports": { ".": "./src/index.ts" },
+  "types": "./src/index.ts",
+  "dependencies": {"@hearth/spec": "*", "@hearth/catalog": "*"}
+}

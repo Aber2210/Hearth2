@@ -1,0 +1,8 @@
+{
+  "name": "@hearth/hub",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "description": "边缘网关：设备接入、值守管线、告警生命周期、本地 API 与状态流",
+  "dependencies": {"@hearth/spec": "*", "@hearth/catalog": "*", "@hearth/physics": "*", "@hearth/planner": "*", "@hearth/sim": "*", "@hearth/fusion": "*", "@hearth/protocol": "*", "ws": "^8.23.4"}, "devDependencies": {"@types/ws": "^8.18.2"}
+}

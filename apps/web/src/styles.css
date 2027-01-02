@@ -1,0 +1,11 @@
+/* 安巢 Hearth — a dark, quiet interface: the home is the brightest thing on the page.
+   The rules live in styles/, one file per area of the page, imported below in cascade order: a later file may
+   override an earlier one at equal specificity, so keep this order when adding a part (WU-280). */
+@import './styles/base.css';
+@import './styles/controls.css';
+@import './styles/live.css';
+@import './styles/side-panel.css';
+@import './styles/planner.css';
+@import './styles/responsive.css';
+@import './styles/capture.css';
+@import './styles/panels.css';

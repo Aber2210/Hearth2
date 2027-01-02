@@ -1,0 +1,130 @@
+:root {
+  --bg: #0f1419;
+  --panel: #151c23;
+  --panel-2: #1b242d;
+  --line: #28333e;
+  --text: #e9e3d7;
+  --muted: #97a4b0;
+  --accent: #ff9e40;
+  --blue: #4fc3f7;
+  --green: #66bb6a;
+  --red: #ef5350;
+  --amber: #ffb300;
+  --orange: #ff7043;
+  --radius: 10px;
+  --font: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+body {
+  background: var(--bg);
+  color: var(--text);
+  font: 14px/1.5 var(--font);
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+}
+.boot {
+  padding: 24px;
+  color: var(--muted);
+}
+
+/* Frame */
+.app {
+  height: 100dvh;
+  display: grid;
+  /* The one column may not grow past the window, whatever the header's content would like. */
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: 52px minmax(0, 1fr) auto;
+}
+.disclaimer {
+  padding: 4px 16px;
+  border-top: 1px solid var(--line);
+  background: var(--panel);
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.4;
+  text-align: center;
+}
+.bar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 0 16px;
+  background: var(--panel);
+  border-bottom: 1px solid var(--line);
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  font-size: 16px;
+  white-space: nowrap;
+}
+.brand small {
+  color: var(--muted);
+  font-weight: 500;
+}
+.where {
+  flex: 1;
+  min-width: 0;
+  color: var(--muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+nav {
+  display: flex;
+  gap: 4px;
+}
+.page {
+  min-height: 0;
+}
+main {
+  min-height: 0;
+}
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--muted);
+  flex: none;
+}
+.line-online .dot {
+  background: var(--green);
+  box-shadow: 0 0 8px var(--green);
+}
+.line-connecting .dot {
+  background: var(--amber);
+  animation: pulse 1s ease-in-out infinite alternate;
+}
+.line-offline .dot {
+  background: var(--blue);
+}
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 12px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 13px;
+  white-space: nowrap;
+}
+.count {
+  background: var(--red);
+  color: #fff;
+  border-radius: 999px;
+  padding: 0 8px;
+  font-size: 12px;
+  font-weight: 700;
+}
